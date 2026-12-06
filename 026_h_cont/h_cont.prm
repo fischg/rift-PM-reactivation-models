@@ -14,7 +14,7 @@ set Output directory                       = output
 
 set Nonlinear solver scheme                = single Advection, iterated Stokes
 set Max nonlinear iterations               = 120
-set Nonlinear solver tolerance             = 2e-5
+set Nonlinear solver tolerance             = 5e-4
 set Max nonlinear iterations in pre-refinement      = 0
 
 
@@ -425,9 +425,9 @@ subsection Material model
     # the resulting strain-dependent factor is multiplied to the viscous viscosity (i.e. weakening if it is < 1)
     # order:                                     background     ,  sediment_age   , pl_strain  , viscous_strain , deposition_depth , sediment   , upper  ,  lower    , mantle_L
     set Prefactor strain weakening factors       =     1.0      ,   1.0           ,   1.0      ,        1.0     ,   1.0            ,   1.0      ,   1.0  ,     1.0   ,    1.0
-    set Strain healing mechanism = temperature dependent
-    set Strain healing temperature dependent recovery rate = 1e-10
-    set Strain healing temperature dependent prefactor = 0.
+    #set Strain healing mechanism = temperature dependent
+    #set Strain healing temperature dependent recovery rate = 1e-10
+    #set Strain healing temperature dependent prefactor = 0.
     #set Clean strain = true
   end
 end
