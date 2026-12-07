@@ -426,7 +426,7 @@ subsection Material model
     # order:                                     background     ,  sediment_age   , pl_strain  , viscous_strain , deposition_depth , sediment   , upper  ,  lower    , mantle_L
     set Prefactor strain weakening factors       =     1.0      ,   1.0           ,   1.0      ,        1.0     ,   1.0            ,   1.0      ,   1.0  ,     1.0   ,    1.0
     set Strain healing mechanism = temperature dependent
-    set Strain healing temperature dependent recovery rate = 4.44e-13
+    set Strain healing temperature dependent recovery rate = 3.17e-13
     set Strain healing temperature dependent prefactor = 0.
     #set Clean strain = true
   end
